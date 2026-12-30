@@ -1,7 +1,7 @@
 {
   "name": "Theme park bingo",
   "short_name": "Park Bingo",
-  "description": "People-watching bingo for a day at the parks.",
+  "description": "People-watching bingo for a day at Walt Disney World. Play on your phone or print cards.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

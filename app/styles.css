@@ -141,6 +141,21 @@ button { font: inherit; cursor: pointer; }
 
 .loading { text-align: center; color: var(--ink-soft); }
 
+/* About text under the setup form (also what search engines read) -------- */
+
+.about {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.about h2 { font-size: 1rem; margin: 0 0 6px; color: var(--ink); }
+.about p { margin: 0 0 10px; }
+.about a { color: var(--line-strong); font-weight: 600; }
+.about .fine { font-size: 0.8rem; }
+
 /* Done playing ----------------------------------------------------------- */
 
 .card-action { margin-top: 16px; }
